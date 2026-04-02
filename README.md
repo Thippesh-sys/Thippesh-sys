@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi 👋, I'm Thippesh
 
-<!--
-**Thippesh-sys/Thippesh-sys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💻 Python Developer | Full Stack Developer
 
-Here are some ideas to get you started:
+- 🔭 I’m currently working on Automation and Machine Learning projects  
+- 🌱 I’m learning advanced Python and web technologies  
+- 👯 I’m looking for job opportunities in software development  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Skills
+- Python, JavaScript  
+- HTML, CSS, React.js  
+- MySQL  
+- Selenium, Machine Learning  
+
+---
+
+## 📂 Projects
+- Automated Job Application Bot  
+- Spam Detector (Machine Learning)  
+
+---
+
+## 📫 Contact Me
+- Email: thippilalu45@gmail.com  
+- LinkedIn: https://www.linkedin.com/in/mangali-thippesh-829899394  
